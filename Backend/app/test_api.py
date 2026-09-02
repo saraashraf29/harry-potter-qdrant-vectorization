@@ -1,5 +1,5 @@
 from fastapi.testclient import TestClient
-from rag_api import app
+from Backend.app.main import app
 
 client = TestClient(app)
 
